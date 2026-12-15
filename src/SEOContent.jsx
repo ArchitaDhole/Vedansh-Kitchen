@@ -34,50 +34,81 @@ function SEOContent() {
         </p>
 
         <h2 id="seo-title">
-          घाटकोपरमधील खरवस आणि तूप |
-          Kharvas, Tup &amp; Ghee in Ghatkopar
+          घाटकोपरमधील गाईच्या दुधाचा खरवस आणि तूप |
+          Cow Kharvas, Tup &amp; Ghee in Ghatkopar
         </h2>
 
         <p className="seo-intro">
-          घाटकोपरमध्ये खरवस, खरवस दूध किंवा तूप शोधत आहात?
-          वेदांश किचनमध्ये खरवस दूध, तयार खरवस आणि तूप
-          यांची माहिती व किंमती पाहा. आमच्या पदार्थांचे
-          फोटो आणि व्हिडिओ पाहण्यासाठी वेबसाइटला भेट द्या.
+          घाटकोपरमध्ये गाईच्या चिकाचा खरवस, खरवस दूध
+          किंवा तूप शोधत आहात? वेदांश किचनमध्ये खरवस दूध,
+          तयार खरवस आणि तूप यांची माहिती व किंमती पाहा.
+          आमच्या पदार्थांचे फोटो आणि व्हिडिओ वेबसाइटवर उपलब्ध आहेत.
         </p>
 
         <p>
-          Looking for Kharvas in Ghatkopar, Mumbai?
+          Looking for Cow Kharvas in Ghatkopar, Mumbai?
           Vedansh Kitchen showcases Kharvas Milk,
-          Ready-made Kharvas and Tup (Ghee).
-          Explore our products, view their prices and
-          contact us for enquiries.
+          Ready-made Kharvas and Tup (Ghee). Explore our
+          products, view their prices and contact us for enquiries.
         </p>
 
         <p>
-          Whether you are searching for Kharvas in Ghatkopar,
-          Kharvas Milk near you, Ready-made Kharvas or Ghee
-          in Ghatkopar, you can explore the products listed
-          at Vedansh Kitchen.
+          Cow Kharvas is also searched for as Chik Kharvas,
+          Cow Colostrum Kharvas and First Milk Kharvas.
+          If you are searching for Kharvas in Ghatkopar,
+          Kharvas near you or Kharvas in Mumbai, explore
+          the products listed at Vedansh Kitchen.
+        </p>
+
+        <p>
+          वेदांश किचनमध्ये गाईच्या चिकाचा खरवस,
+          खरवस दूध, तयार खरवस आणि तूप यांची माहिती
+          उपलब्ध आहे. घाटकोपरमध्ये खरवस कुठे मिळेल
+          किंवा तूप कुठे मिळेल हे शोधत असल्यास
+          उत्पादन विभाग पाहा.
         </p>
 
         <div className="seo-product-info">
 
           <article>
             <h3>
-              घाटकोपरमधील खरवस दूध |
-              Kharvas Milk in Ghatkopar
+              गाईच्या दुधाचा खरवस |
+              Cow Kharvas in Ghatkopar
             </h3>
 
             <p>
-              खरवस दूध आवडणाऱ्यांसाठी वेदांश किचनमधील
-              खरवस दूध. घाटकोपर, मुंबई येथील उत्पादनाची
-              किंमत आणि अधिक माहितीसाठी संपर्क साधा.
+              गाईच्या चिकापासून बनवला जाणारा खरवस
+              हा पारंपरिक पदार्थ आहे. Cow Kharvas,
+              Cow Colostrum Kharvas, Chik Kharvas
+              किंवा First Milk Kharvas शोधत असल्यास
+              वेदांश किचनच्या उत्पादनाची माहिती पाहा.
+            </p>
+
+            <p>
+              Explore Cow Kharvas at Vedansh Kitchen.
+              Looking for Cow Kharvas in Ghatkopar,
+              Colostrum Kharvas in Mumbai or Chik Kharvas?
+              Contact us for product enquiries.
+            </p>
+
+            <strong>Explore product details and availability</strong>
+          </article>
+
+          <article>
+            <h3>
+              खरवस दूध | Kharvas Milk in Ghatkopar
+            </h3>
+
+            <p>
+              घाटकोपरमध्ये खरवस दूध शोधत आहात?
+              वेदांश किचनमधील खरवस दुधाची किंमत
+              आणि उत्पादनाची माहिती पाहा.
             </p>
 
             <p>
               Explore Kharvas Milk at Vedansh Kitchen.
               Check the listed price and enquire about
-              availability in Ghatkopar.
+              availability in Ghatkopar, Mumbai.
             </p>
 
             <strong>₹200 / 500 ml</strong>
@@ -85,8 +116,7 @@ function SEOContent() {
 
           <article>
             <h3>
-              घाटकोपरमधील तयार खरवस |
-              Ready-made Kharvas in Ghatkopar
+              तयार खरवस | Ready-made Kharvas in Ghatkopar
             </h3>
 
             <p>
@@ -106,20 +136,20 @@ function SEOContent() {
 
           <article>
             <h3>
-              घाटकोपरमधील तूप | Tup / Ghee in Ghatkopar
+              घाटकोपरमधील तूप | Tup, Toop &amp; Ghee
             </h3>
 
             <p>
-              तूप म्हणजेच Ghee. वेदांश किचनमध्ये उपलब्ध
-              तुपाची किंमत आणि उत्पादनाची माहिती पाहा.
-              घाटकोपरमध्ये तूप शोधत असल्यास चौकशीसाठी
-              आमच्याशी संपर्क साधा.
+              तूप म्हणजेच Ghee. Tup, Toop किंवा Ghee
+              in Ghatkopar शोधत असल्यास वेदांश किचनमध्ये
+              उपलब्ध तुपाची किंमत आणि उत्पादनाची माहिती पाहा.
             </p>
 
             <p>
-              Searching for Tup, Toop or Ghee in Ghatkopar?
-              Explore the Tup listed at Vedansh Kitchen.
-              Contact us for product enquiries.
+              Searching for Tup in Ghatkopar, Ghee in Mumbai
+              or a Ghee shop in Ghatkopar? Explore the Tup
+              listed at Vedansh Kitchen and contact us
+              for product enquiries.
             </p>
 
             <strong>₹450 / 500 ml</strong>
@@ -136,33 +166,34 @@ function SEOContent() {
 
           <details>
             <summary>
-              Where can I find Kharvas in Ghatkopar?
+              Where can I find Cow Kharvas in Ghatkopar?
             </summary>
             <p>
-              You can explore Kharvas Milk and Ready-made
-              Kharvas listed by Vedansh Kitchen in Ghatkopar,
-              Mumbai. Contact us to enquire about availability.
+              You can explore Cow Kharvas listed by
+              Vedansh Kitchen in Ghatkopar, Mumbai.
+              Contact us to enquire about availability.
             </p>
           </details>
 
           <details>
             <summary>
-              Where can I buy Tup in Ghatkopar?
+              What is Cow Colostrum Kharvas?
             </summary>
             <p>
-              Vedansh Kitchen lists Tup at ₹450 per 500 ml.
-              Contact us for enquiries and availability.
+              Cow Colostrum Kharvas, also known as Chik Kharvas
+              or First Milk Kharvas, is a traditional dessert
+              made using cow's first milk.
             </p>
           </details>
 
           <details>
             <summary>
-              Where can I find Ghee in Ghatkopar?
+              Where can I find Chik Kharvas in Mumbai?
             </summary>
             <p>
-              Tup is also known as Ghee. You can explore
-              the Tup product listed at Vedansh Kitchen
-              and contact us for more information.
+              Explore the Cow Kharvas product listed by
+              Vedansh Kitchen in Ghatkopar, Mumbai.
+              Contact us for availability enquiries.
             </p>
           </details>
 
@@ -187,10 +218,22 @@ function SEOContent() {
 
           <details>
             <summary>
-              What is the price of Tup or Ghee?
+              Where can I find Tup in Ghatkopar?
             </summary>
             <p>
-              Tup is listed at ₹450 per 500 ml.
+              Vedansh Kitchen lists Tup at ₹450 per 500 ml.
+              Contact us for enquiries and availability.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Is Tup the same as Ghee?
+            </summary>
+            <p>
+              Tup and Toop are commonly used names for Ghee.
+              You can explore the Tup product listed at
+              Vedansh Kitchen.
             </p>
           </details>
 
@@ -199,9 +242,21 @@ function SEOContent() {
               घाटकोपरमध्ये खरवस कुठे मिळेल?
             </summary>
             <p>
-              वेदांश किचन, घाटकोपर, मुंबई येथे खरवस दूध
-              आणि तयार खरवस यांची माहिती व किंमती पाहू शकता.
+              वेदांश किचन, घाटकोपर, मुंबई येथे गाईच्या
+              चिकाचा खरवस, खरवस दूध आणि तयार खरवस
+              यांची माहिती व किंमती पाहू शकता.
               उपलब्धतेसाठी संपर्क साधा.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              गाईच्या चिकाचा खरवस म्हणजे काय?
+            </summary>
+            <p>
+              गाईच्या पहिल्या दुधापासून म्हणजेच चिकापासून
+              बनवला जाणारा पारंपरिक गोड पदार्थ म्हणजे
+              गाईच्या चिकाचा खरवस.
             </p>
           </details>
 
