@@ -53,21 +53,23 @@
 }
 
 .seo-product-info h3 {
-  margin-bottom: 12px;
+  margin-bottom: 14px;
   color: #743f2b;
   font-family: "Playfair Display", serif;
   font-size: 19px;
+  line-height: 1.5;
 }
 
 .seo-product-info p {
-  min-height: 85px;
-  margin-bottom: 15px;
+  margin-bottom: 13px;
   color: #806b5c;
   font-size: 13px;
   line-height: 1.8;
 }
 
 .seo-product-info strong {
+  display: inline-block;
+  margin-top: 5px;
   color: #984e35;
   font-size: 17px;
 }
@@ -81,6 +83,7 @@
   color: #743f2b;
   font-family: "Playfair Display", serif;
   font-size: 25px;
+  line-height: 1.5;
 }
 
 .seo-faq details {
@@ -92,6 +95,7 @@
   color: #493326;
   font-size: 14px;
   font-weight: 700;
+  line-height: 1.6;
   cursor: pointer;
 }
 
@@ -128,10 +132,6 @@
 
   .seo-product-info {
     grid-template-columns: 1fr;
-  }
-
-  .seo-product-info p {
-    min-height: auto;
   }
 }
 

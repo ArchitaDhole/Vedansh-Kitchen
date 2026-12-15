@@ -17,15 +17,16 @@ function SEOContent() {
     productsSection.appendChild(host);
     setTarget(host);
 
-    return () => {
-      host.remove();
-    };
+    return () => host.remove();
   }, []);
 
   if (!target) return null;
 
   return createPortal(
-    <section className="seo-content-section" aria-labelledby="seo-title">
+    <section
+      className="seo-content-section"
+      aria-labelledby="seo-title"
+    >
       <div className="seo-content-inner">
 
         <p className="seo-eyebrow">
@@ -33,62 +34,163 @@ function SEOContent() {
         </p>
 
         <h2 id="seo-title">
-          घाटकोपरमधील खरवस आणि तूप | Kharvas &amp; Tup in Ghatkopar
+          घाटकोपरमधील खरवस आणि तूप |
+          Kharvas, Tup &amp; Ghee in Ghatkopar
         </h2>
 
         <p className="seo-intro">
-          घाटकोपरमध्ये खरवस दूध, तयार खरवस किंवा तूप शोधत आहात?
-          वेदांश किचनच्या वेबसाइटवर आमचे पदार्थ, किंमती, फोटो आणि
-          व्हिडिओ पाहा. अधिक माहितीसाठी WhatsApp वर चौकशी करा.
+          घाटकोपरमध्ये खरवस, खरवस दूध किंवा तूप शोधत आहात?
+          वेदांश किचनमध्ये खरवस दूध, तयार खरवस आणि तूप
+          यांची माहिती व किंमती पाहा. आमच्या पदार्थांचे
+          फोटो आणि व्हिडिओ पाहण्यासाठी वेबसाइटला भेट द्या.
         </p>
 
         <p>
-          Looking for Kharvas in Ghatkopar, Mumbai? Vedansh Kitchen
-          showcases traditional Kharvas Milk, Ready-made Kharvas and
-          Tup. Explore the products, check the listed prices and
+          Looking for Kharvas in Ghatkopar, Mumbai?
+          Vedansh Kitchen showcases Kharvas Milk,
+          Ready-made Kharvas and Tup (Ghee).
+          Explore our products, view their prices and
           contact us for enquiries.
         </p>
 
+        <p>
+          Whether you are searching for Kharvas in Ghatkopar,
+          Kharvas Milk near you, Ready-made Kharvas or Ghee
+          in Ghatkopar, you can explore the products listed
+          at Vedansh Kitchen.
+        </p>
+
         <div className="seo-product-info">
+
           <article>
-            <h3>खरवस दूध | Kharvas Milk</h3>
+            <h3>
+              घाटकोपरमधील खरवस दूध |
+              Kharvas Milk in Ghatkopar
+            </h3>
+
             <p>
-              वेदांश किचनचे खरवस दूध. वेबसाइटवर उपलब्ध उत्पादनाची
-              माहिती आणि किंमत पाहा.
+              खरवस दूध आवडणाऱ्यांसाठी वेदांश किचनमधील
+              खरवस दूध. घाटकोपर, मुंबई येथील उत्पादनाची
+              किंमत आणि अधिक माहितीसाठी संपर्क साधा.
             </p>
+
+            <p>
+              Explore Kharvas Milk at Vedansh Kitchen.
+              Check the listed price and enquire about
+              availability in Ghatkopar.
+            </p>
+
             <strong>₹200 / 500 ml</strong>
           </article>
 
           <article>
-            <h3>तयार खरवस | Ready-made Kharvas</h3>
+            <h3>
+              घाटकोपरमधील तयार खरवस |
+              Ready-made Kharvas in Ghatkopar
+            </h3>
+
             <p>
-              तयार खरवसाबद्दल माहिती आणि किंमत पाहण्यासाठी
-              वेदांश किचनच्या उत्पादन विभागाला भेट द्या.
+              तयार खरवसाची माहिती, फोटो आणि किंमत
+              पाहण्यासाठी वेदांश किचनच्या उत्पादन विभागाला
+              भेट द्या.
             </p>
+
+            <p>
+              Looking for Ready-made Kharvas in Ghatkopar?
+              Explore the product at Vedansh Kitchen and
+              contact us for availability.
+            </p>
+
             <strong>₹250 / 500 ml</strong>
           </article>
 
           <article>
-            <h3>तूप | Tup / Ghee</h3>
+            <h3>
+              घाटकोपरमधील तूप | Tup / Ghee in Ghatkopar
+            </h3>
+
             <p>
-              घाटकोपरमधील तुपाबद्दल चौकशी करण्यासाठी
-              वेदांश किचनशी संपर्क साधा.
+              तूप म्हणजेच Ghee. वेदांश किचनमध्ये उपलब्ध
+              तुपाची किंमत आणि उत्पादनाची माहिती पाहा.
+              घाटकोपरमध्ये तूप शोधत असल्यास चौकशीसाठी
+              आमच्याशी संपर्क साधा.
             </p>
+
+            <p>
+              Searching for Tup, Toop or Ghee in Ghatkopar?
+              Explore the Tup listed at Vedansh Kitchen.
+              Contact us for product enquiries.
+            </p>
+
             <strong>₹450 / 500 ml</strong>
           </article>
+
         </div>
 
         <div className="seo-faq">
-          <h3>वारंवार विचारले जाणारे प्रश्न | FAQs</h3>
+
+          <h3>
+            वारंवार विचारले जाणारे प्रश्न |
+            Frequently Asked Questions
+          </h3>
 
           <details>
             <summary>
               Where can I find Kharvas in Ghatkopar?
             </summary>
             <p>
-              You can explore Kharvas Milk and Ready-made Kharvas
-              from Vedansh Kitchen in Ghatkopar, Mumbai. Contact us
-              to enquire about availability.
+              You can explore Kharvas Milk and Ready-made
+              Kharvas listed by Vedansh Kitchen in Ghatkopar,
+              Mumbai. Contact us to enquire about availability.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Where can I buy Tup in Ghatkopar?
+            </summary>
+            <p>
+              Vedansh Kitchen lists Tup at ₹450 per 500 ml.
+              Contact us for enquiries and availability.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              Where can I find Ghee in Ghatkopar?
+            </summary>
+            <p>
+              Tup is also known as Ghee. You can explore
+              the Tup product listed at Vedansh Kitchen
+              and contact us for more information.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              What is the price of Kharvas Milk?
+            </summary>
+            <p>
+              Kharvas Milk is listed at ₹200 per 500 ml
+              at Vedansh Kitchen.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              What is the price of Ready-made Kharvas?
+            </summary>
+            <p>
+              Ready-made Kharvas is listed at ₹250 per 500 ml.
+            </p>
+          </details>
+
+          <details>
+            <summary>
+              What is the price of Tup or Ghee?
+            </summary>
+            <p>
+              Tup is listed at ₹450 per 500 ml.
             </p>
           </details>
 
@@ -97,19 +199,20 @@ function SEOContent() {
               घाटकोपरमध्ये खरवस कुठे मिळेल?
             </summary>
             <p>
-              वेदांश किचन, घाटकोपर, मुंबई येथे खरवस दूध आणि तयार
-              खरवस यांची माहिती व किंमती उपलब्ध आहेत. उपलब्धतेसाठी
-              WhatsApp वर संपर्क साधा.
+              वेदांश किचन, घाटकोपर, मुंबई येथे खरवस दूध
+              आणि तयार खरवस यांची माहिती व किंमती पाहू शकता.
+              उपलब्धतेसाठी संपर्क साधा.
             </p>
           </details>
 
           <details>
             <summary>
-              What are the prices of Kharvas and Tup?
+              घाटकोपरमध्ये तूप कुठे मिळेल?
             </summary>
             <p>
-              Kharvas Milk: ₹200 per 500 ml. Ready-made Kharvas:
-              ₹250 per 500 ml. Tup: ₹450 per 500 ml.
+              वेदांश किचनमध्ये तुपाची माहिती आणि किंमत
+              उपलब्ध आहे. अधिक माहितीसाठी WhatsApp वर
+              चौकशी करा.
             </p>
           </details>
 
@@ -118,7 +221,8 @@ function SEOContent() {
               What are Vedansh Kitchen's business hours?
             </summary>
             <p>
-              The listed business hours are 8:00 AM to 10:00 PM.
+              The listed business hours are
+              8:00 AM to 10:00 PM.
             </p>
           </details>
 
@@ -128,19 +232,11 @@ function SEOContent() {
             </summary>
             <p>
               WhatsApp enquiries: 9773414167.
-              Other contact numbers: 8779894598 and 9702924324.
+              Other contact numbers: 8779894598
+              and 9702924324.
             </p>
           </details>
 
-          <details>
-            <summary>
-              वेदांश किचनशी संपर्क कसा साधायचा?
-            </summary>
-            <p>
-              WhatsApp चौकशीसाठी 9773414167 या क्रमांकावर संपर्क
-              साधा. इतर संपर्क क्रमांक 8779894598 आणि 9702924324 आहेत.
-            </p>
-          </details>
         </div>
 
         <a
