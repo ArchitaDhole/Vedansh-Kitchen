@@ -1,5 +1,14 @@
+
 import { useEffect, useState } from "react";
 import "./App.css";
+
+const WHATSAPP_NUMBER = "919773414167";
+
+const phoneNumbers = [
+  "9773414167",
+  "8779894598",
+  "9702924324",
+];
 
 const products = [
   {
@@ -8,6 +17,7 @@ const products = [
     marathiName: "खरवस दूध",
     price: 200,
     quantity: "500 ml",
+    marathiQuantity: "५०० मि.ली.",
     image: "/assets/images/kharvas1.jpeg",
     description:
       "A traditional Maharashtrian favourite, made for those who love authentic flavours.",
@@ -20,6 +30,7 @@ const products = [
     marathiName: "तयार खरवस",
     price: 250,
     quantity: "500 ml",
+    marathiQuantity: "५०० मि.ली.",
     image: "/assets/images/readymade-kharvas1.jpeg",
     description:
       "Enjoy the traditional taste of kharvas in a ready-to-enjoy form.",
@@ -32,6 +43,7 @@ const products = [
     marathiName: "तूप",
     price: 450,
     quantity: "500 ml",
+    marathiQuantity: "५०० मि.ली.",
     image: "/assets/images/tup1.jpeg",
     description:
       "A traditional kitchen essential for everyday meals and special recipes.",
@@ -78,94 +90,55 @@ const galleryImages = [
 const videos = [
   {
     src: "/assets/videos/kharvas1.mp4",
-    title: "Kharvas",
+    title: "खरवस",
+    englishTitle: "Kharvas",
     poster: "/assets/images/kharvas1.jpeg",
   },
   {
     src: "/assets/videos/kharvas2.mp4",
-    title: "Kharvas preparation",
+    title: "खरवस तयार करताना",
+    englishTitle: "Kharvas preparation",
     poster: "/assets/images/kharvas2.jpeg",
   },
   {
     src: "/assets/videos/readymade-kharvas1.mp4",
-    title: "Ready-made Kharvas",
+    title: "तयार खरवस",
+    englishTitle: "Ready-made Kharvas",
     poster: "/assets/images/readymade-kharvas1.jpeg",
   },
   {
     src: "/assets/videos/readymade-kharvas2.mp4",
-    title: "Ready-made Kharvas",
+    title: "तयार खरवस",
+    englishTitle: "Ready-made Kharvas",
     poster: "/assets/images/readymade-kharvas2.jpeg",
   },
   {
     src: "/assets/videos/readymade-kharvas3.mp4",
-    title: "Ready-made Kharvas",
+    title: "तयार खरवस",
+    englishTitle: "Ready-made Kharvas",
     poster: "/assets/images/readymade-kharvas3.jpeg",
   },
   {
     src: "/assets/videos/readymade-kharvas4.mp4",
-    title: "Ready-made Kharvas",
+    title: "तयार खरवस",
+    englishTitle: "Ready-made Kharvas",
     poster: "/assets/images/readymade-kharvas1.jpeg",
   },
   {
     src: "/assets/videos/tup1.mp4",
-    title: "Tup",
+    title: "तूप",
+    englishTitle: "Tup",
     poster: "/assets/images/tup1.jpeg",
   },
   {
     src: "/assets/videos/tup2.mp4",
-    title: "Tup",
+    title: "तूप",
+    englishTitle: "Tup",
     poster: "/assets/images/tup1.jpeg",
   },
 ];
 
 const content = {
-  en: {
-    announcement: "A taste of tradition, made with care",
-    home: "Home",
-    products: "Our Products",
-    about: "Our Story",
-    gallery: "Gallery",
-    videos: "Videos",
-    contact: "Contact",
-    heroEyebrow: "TRADITIONAL FLAVOURS • GHATKOPAR",
-    heroTitle: "A taste of tradition, made with love.",
-    heroText:
-      "Discover traditional Kharvas and Tup from Vedansh Kitchen. Bringing familiar flavours to homes in Ghatkopar.",
-    explore: "Explore Our Products",
-    ourStory: "Our Story",
-    productsEyebrow: "WHAT WE OFFER",
-    productsTitle: "Our Specialities",
-    productsText:
-      "Discover our selection of traditional products, prepared for those who appreciate familiar flavours.",
-    per500: "per 500 ml",
-    storyEyebrow: "A LITTLE ABOUT US",
-    storyTitle: "Tradition in every taste.",
-    storyText:
-      "Vedansh Kitchen celebrates the flavours of traditional Indian kitchens. Our focus is on bringing Kharvas and Tup to people who appreciate these familiar favourites.",
-    storyTextTwo:
-      "We believe that good food is about more than taste. It is about memories, traditions and the joy of sharing something special.",
-    galleryEyebrow: "A CLOSER LOOK",
-    galleryTitle: "Our Gallery",
-    galleryText:
-      "A glimpse of Vedansh Kitchen, our products and the work behind them.",
-    videosEyebrow: "WATCH & EXPLORE",
-    videosTitle: "From Our Kitchen",
-    videosText:
-      "Explore our product videos and get a closer look at Vedansh Kitchen.",
-    contactEyebrow: "WE WOULD LOVE TO HEAR FROM YOU",
-    contactTitle: "Get in touch with us.",
-    contactText:
-      "Have a question about our products? Contact Vedansh Kitchen to know more about availability and details.",
-    locationLabel: "Area",
-    locationValue: "Ghatkopar, Mumbai",
-    hoursLabel: "Business Hours",
-    hoursValue: "8:00 AM – 10:00 PM",
-    contactNote:
-      "Contact details can be added here once the business phone number is confirmed.",
-    footerText: "A taste of tradition, made with care.",
-    copyright: "All rights reserved.",
-    viewProducts: "View Products",
-  },
   mr: {
     announcement: "परंपरेची चव, आपुलकीने तयार केलेली",
     home: "मुख्यपृष्ठ",
@@ -185,6 +158,7 @@ const content = {
     productsText:
       "पारंपरिक चवी आवडणाऱ्यांसाठी आमच्या खास पदार्थांची निवड.",
     per500: "प्रति ५०० मि.ली.",
+    enquireProduct: "या पदार्थाबद्दल चौकशी करा",
     storyEyebrow: "आमच्याबद्दल थोडेसे",
     storyTitle: "प्रत्येक घासात परंपरेची चव.",
     storyText:
@@ -207,22 +181,101 @@ const content = {
     locationValue: "घाटकोपर, मुंबई",
     hoursLabel: "वेळ",
     hoursValue: "सकाळी ८ ते रात्री १०",
-    contactNote:
-      "व्यवसायाचा फोन नंबर निश्चित झाल्यानंतर संपर्काची माहिती येथे जोडता येईल.",
+    phoneLabel: "संपर्क क्रमांक",
+    whatsappLabel: "व्हॉट्सॲपवर चौकशी करा",
+    floatingEnquire: "चौकशी करा",
     footerText: "परंपरेची चव, आपुलकीने तयार केलेली.",
     copyright: "सर्व हक्क राखीव.",
     viewProducts: "पदार्थ पाहा",
+    backToTop: "वर जा",
+  },
+
+  en: {
+    announcement: "A taste of tradition, made with care",
+    home: "Home",
+    products: "Our Products",
+    about: "Our Story",
+    gallery: "Gallery",
+    videos: "Videos",
+    contact: "Contact",
+    heroEyebrow: "TRADITIONAL FLAVOURS • GHATKOPAR",
+    heroTitle: "A taste of tradition, made with love.",
+    heroText:
+      "Discover traditional Kharvas and Tup from Vedansh Kitchen. Bringing familiar flavours to homes in Ghatkopar.",
+    explore: "Explore Our Products",
+    ourStory: "Our Story",
+    productsEyebrow: "WHAT WE OFFER",
+    productsTitle: "Our Specialities",
+    productsText:
+      "Discover our selection of traditional products, prepared for those who appreciate familiar flavours.",
+    per500: "per 500 ml",
+    enquireProduct: "Enquire about this product",
+    storyEyebrow: "A LITTLE ABOUT US",
+    storyTitle: "Tradition in every taste.",
+    storyText:
+      "Vedansh Kitchen celebrates the flavours of traditional Indian kitchens. Our focus is on bringing Kharvas and Tup to people who appreciate these familiar favourites.",
+    storyTextTwo:
+      "We believe that good food is about more than taste. It is about memories, traditions and the joy of sharing something special.",
+    galleryEyebrow: "A CLOSER LOOK",
+    galleryTitle: "Our Gallery",
+    galleryText:
+      "A glimpse of Vedansh Kitchen, our products and the work behind them.",
+    videosEyebrow: "WATCH & EXPLORE",
+    videosTitle: "From Our Kitchen",
+    videosText:
+      "Explore our product videos and get a closer look at Vedansh Kitchen.",
+    contactEyebrow: "WE WOULD LOVE TO HEAR FROM YOU",
+    contactTitle: "Get in touch with us.",
+    contactText:
+      "Have a question about our products? Contact Vedansh Kitchen to know more about availability and details.",
+    locationLabel: "Area",
+    locationValue: "Ghatkopar, Mumbai",
+    hoursLabel: "Business Hours",
+    hoursValue: "8:00 AM – 10:00 PM",
+    phoneLabel: "Contact Numbers",
+    whatsappLabel: "Enquire on WhatsApp",
+    floatingEnquire: "Enquire",
+    footerText: "A taste of tradition, made with care.",
+    copyright: "All rights reserved.",
+    viewProducts: "View Products",
+    backToTop: "Back to top",
   },
 };
 
+function WhatsAppIcon() {
+  return (
+    <svg
+      className="whatsapp-icon"
+      viewBox="0 0 32 32"
+      fill="currentColor"
+      aria-hidden="true"
+    >
+      <path d="M16.04 3C8.87 3 3.04 8.82 3.04 16c0 2.29.6 4.52 1.75 6.48L3 29l6.69-1.75A12.93 12.93 0 0 0 16.04 29C23.22 29 29.04 23.18 29.04 16S23.22 3 16.04 3Zm0 23.72c-2.02 0-4-.55-5.72-1.6l-.41-.24-3.97 1.04 1.06-3.87-.27-.43A10.68 10.68 0 1 1 16.04 26.72Zm5.86-7.99c-.32-.16-1.89-.93-2.18-1.03-.29-.1-.5-.16-.71.16-.21.32-.82 1.03-1 1.24-.19.21-.37.24-.69.08-.32-.16-1.35-.5-2.57-1.58-.95-.85-1.59-1.9-1.78-2.22-.18-.32-.02-.49.14-.65.14-.14.32-.37.48-.55.16-.19.21-.32.32-.53.1-.21.05-.4-.03-.56-.08-.16-.71-1.72-.98-2.35-.26-.62-.52-.54-.71-.55h-.61c-.21 0-.55.08-.84.4-.29.32-1.1 1.08-1.1 2.64s1.13 3.06 1.29 3.27c.16.21 2.22 3.39 5.38 4.75.75.32 1.34.52 1.8.66.76.24 1.45.21 1.99.13.61-.09 1.89-.77 2.16-1.51.26-.74.26-1.37.18-1.51-.08-.13-.29-.21-.61-.37Z" />
+    </svg>
+  );
+}
+
+function getWhatsAppLink(message) {
+  return `https://wa.me/${WHATSAPP_NUMBER}?text=${encodeURIComponent(message)}`;
+}
+
+function getProductWhatsAppLink(product, language) {
+  const message =
+    language === "mr"
+      ? `नमस्कार वेदांश किचन! मला ${product.marathiName} (₹${product.price} / ${product.marathiQuantity}) याबद्दल चौकशी करायची आहे. कृपया अधिक माहिती द्या.`
+      : `Hello Vedansh Kitchen! I would like to enquire about ${product.name} (₹${product.price} / ${product.quantity}). Please share more details.`;
+
+  return getWhatsAppLink(message);
+}
+
 function App() {
-  const [language, setLanguage] = useState("en");
+  const [language, setLanguage] = useState("mr");
   const [menuOpen, setMenuOpen] = useState(false);
 
   const t = content[language];
 
   useEffect(() => {
-    document.title = "Vedansh Kitchen | Kharvas & Tup in Ghatkopar, Mumbai";
+    document.title = "Vedansh Kitchen | खरवस आणि तूप घाटकोपर";
 
     let description = document.querySelector(
       'meta[name="description"]'
@@ -235,23 +288,19 @@ function App() {
     }
 
     description.content =
-      "Discover Kharvas, ready-made Kharvas and Tup at Vedansh Kitchen in Ghatkopar, Mumbai. Explore our traditional products, photographs, videos and prices.";
+      "वेदांश किचन, घाटकोपर मुंबई येथे पारंपरिक खरवस, तयार खरवस आणि तूप उपलब्ध. पदार्थ, किंमती, फोटो आणि व्हिडिओ पाहा.";
 
-    let keywords = document.querySelector('meta[name="keywords"]');
-
-    if (!keywords) {
-      keywords = document.createElement("meta");
-      keywords.name = "keywords";
-      document.head.appendChild(keywords);
-    }
-
-    keywords.content =
-      "Kharvas in Ghatkopar, best Kharvas in Ghatkopar, Tup in Ghatkopar, best Tup in Ghatkopar, ready-made Kharvas Mumbai, Kharvas Mumbai, Vedansh Kitchen";
-
-    document.documentElement.lang = language === "mr" ? "mr" : "en";
+    document.documentElement.lang = language;
   }, [language]);
 
   const closeMenu = () => setMenuOpen(false);
+
+  const generalWhatsAppMessage =
+    language === "mr"
+      ? "नमस्कार वेदांश किचन! मला तुमच्या पदार्थांबद्दल अधिक माहिती हवी आहे."
+      : "Hello Vedansh Kitchen! I would like more information about your products.";
+
+  const whatsappLink = getWhatsAppLink(generalWhatsAppMessage);
 
   const navLinks = [
     { label: t.home, href: "#home" },
@@ -292,11 +341,7 @@ function App() {
 
         <nav className={`nav-links ${menuOpen ? "nav-open" : ""}`}>
           {navLinks.map((link) => (
-            <a
-              key={link.href}
-              href={link.href}
-              onClick={closeMenu}
-            >
+            <a key={link.href} href={link.href} onClick={closeMenu}>
               {link.label}
             </a>
           ))}
@@ -305,16 +350,17 @@ function App() {
             className="language-toggle"
             type="button"
             onClick={() =>
-              setLanguage((current) => (current === "en" ? "mr" : "en"))
+              setLanguage((current) =>
+                current === "mr" ? "en" : "mr"
+              )
             }
           >
-            {language === "en" ? "मराठी" : "English"}
+            {language === "mr" ? "English" : "मराठी"}
           </button>
         </nav>
       </header>
 
       <main>
-        {/* HERO */}
         <section className="hero-section" id="home">
           <div className="hero-content">
             <p className="eyebrow">{t.heroEyebrow}</p>
@@ -335,19 +381,20 @@ function App() {
 
             <div className="hero-location">
               <span className="location-dot" />
-              Ghatkopar, Mumbai
+              {t.locationValue}
             </div>
           </div>
 
           <div className="hero-image-wrapper">
             <img
               src="/assets/images/kharvas1.jpeg"
-              alt="Traditional Kharvas from Vedansh Kitchen in Ghatkopar"
+              alt="घाटकोपरमधील वेदांश किचनचा पारंपरिक खरवस"
               className="hero-image"
             />
+
             <div className="hero-image-caption">
               <span>VEDANSH KITCHEN</span>
-              <span>A taste of tradition</span>
+              <span>{t.announcement}</span>
             </div>
           </div>
 
@@ -369,7 +416,7 @@ function App() {
                 <div className="product-image-wrapper">
                   <img
                     src={product.image}
-                    alt={`${product.name} from Vedansh Kitchen, Ghatkopar`}
+                    alt={`${product.marathiName} - Vedansh Kitchen`}
                     className="product-image"
                     loading="lazy"
                   />
@@ -379,15 +426,15 @@ function App() {
                   <p className="product-category">VEDANSH KITCHEN</p>
 
                   <h3>
-                    {language === "en"
-                      ? product.name
-                      : product.marathiName}
+                    {language === "mr"
+                      ? product.marathiName
+                      : product.name}
                   </h3>
 
                   <p className="product-description">
-                    {language === "en"
-                      ? product.description
-                      : product.marathiDescription}
+                    {language === "mr"
+                      ? product.marathiDescription
+                      : product.description}
                   </p>
 
                   <div className="product-price-row">
@@ -396,13 +443,27 @@ function App() {
                         ₹{product.price}
                       </span>
                       <span className="product-quantity">
+                        {" "}
                         / {t.per500}
                       </span>
                     </div>
+
                     <span className="product-weight">
-                      {product.quantity}
+                      {language === "mr"
+                        ? product.marathiQuantity
+                        : product.quantity}
                     </span>
                   </div>
+
+                  <a
+                    href={getProductWhatsAppLink(product, language)}
+                    className="product-whatsapp-button"
+                    target="_blank"
+                    rel="noopener noreferrer"
+                  >
+                    <WhatsAppIcon />
+                    {t.enquireProduct}
+                  </a>
                 </div>
               </article>
             ))}
@@ -414,7 +475,7 @@ function App() {
           <div className="story-image-wrapper">
             <img
               src="/assets/images/business4.jpeg"
-              alt="Vedansh Kitchen"
+              alt="वेदांश किचन"
               className="story-image"
               loading="lazy"
             />
@@ -464,7 +525,7 @@ function App() {
           </div>
 
           <div className="video-grid">
-            {videos.map((video, index) => (
+            {videos.map((video) => (
               <article className="video-card" key={video.src}>
                 <div className="video-frame">
                   <video
@@ -472,13 +533,22 @@ function App() {
                     preload="metadata"
                     playsInline
                     poster={video.poster}
-                    aria-label={video.title}
+                    aria-label={
+                      language === "mr"
+                        ? video.title
+                        : video.englishTitle
+                    }
                   >
                     <source src={video.src} type="video/mp4" />
                     Your browser does not support the video element.
                   </video>
                 </div>
-                <h3>{video.title}</h3>
+
+                <h3>
+                  {language === "mr"
+                    ? video.title
+                    : video.englishTitle}
+                </h3>
               </article>
             ))}
           </div>
@@ -510,7 +580,34 @@ function App() {
                 </div>
               </div>
 
-              <p className="contact-note">{t.contactNote}</p>
+              <div className="contact-detail">
+                <span className="contact-icon">☎</span>
+                <div>
+                  <h3>{t.phoneLabel}</h3>
+
+                  <div className="phone-list">
+                    {phoneNumbers.map((number) => (
+                      <a
+                        href={`tel:+91${number}`}
+                        key={number}
+                        className="phone-link"
+                      >
+                        +91 {number}
+                      </a>
+                    ))}
+                  </div>
+                </div>
+              </div>
+
+              <a
+                href={whatsappLink}
+                className="contact-whatsapp-button"
+                target="_blank"
+                rel="noopener noreferrer"
+              >
+                <WhatsAppIcon />
+                {t.whatsappLabel}
+              </a>
             </div>
           </div>
         </section>
@@ -542,9 +639,23 @@ function App() {
           <span>
             © {new Date().getFullYear()} Vedansh Kitchen. {t.copyright}
           </span>
-          <a href="#home">Back to top ↑</a>
+
+          <a href="#home">{t.backToTop} ↑</a>
         </div>
       </footer>
+
+      {/* FLOATING WHATSAPP BUTTON */}
+      <a
+        href={whatsappLink}
+        className="floating-whatsapp"
+        target="_blank"
+        rel="noopener noreferrer"
+        aria-label="WhatsApp enquiry"
+        title={t.floatingEnquire}
+      >
+        <WhatsAppIcon />
+        <span>{t.floatingEnquire}</span>
+      </a>
     </div>
   );
 }

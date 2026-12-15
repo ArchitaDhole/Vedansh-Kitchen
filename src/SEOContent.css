@@ -1,0 +1,142 @@
+
+.seo-content-section {
+  width: 100%;
+  padding: 75px 7%;
+  background: #fffaf2;
+  border-top: 1px solid rgba(116, 63, 43, 0.1);
+}
+
+.seo-content-inner {
+  max-width: 1050px;
+  margin: 0 auto;
+}
+
+.seo-eyebrow {
+  margin-bottom: 15px;
+  color: #b96848;
+  font-size: 11px;
+  font-weight: 800;
+  letter-spacing: 2px;
+}
+
+.seo-content-inner h2 {
+  margin-bottom: 22px;
+  color: #743f2b;
+  font-family: "Playfair Display", serif;
+  font-size: clamp(27px, 4vw, 39px);
+  line-height: 1.3;
+}
+
+.seo-content-inner > p:not(.seo-eyebrow) {
+  margin-bottom: 17px;
+  color: #806b5c;
+  font-size: 14px;
+  line-height: 1.9;
+}
+
+.seo-intro {
+  font-weight: 600;
+}
+
+.seo-product-info {
+  margin: 35px 0;
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 18px;
+}
+
+.seo-product-info article {
+  padding: 23px;
+  border: 1px solid #e8d5bb;
+  border-radius: 6px;
+  background: #ffffff;
+}
+
+.seo-product-info h3 {
+  margin-bottom: 12px;
+  color: #743f2b;
+  font-family: "Playfair Display", serif;
+  font-size: 19px;
+}
+
+.seo-product-info p {
+  min-height: 85px;
+  margin-bottom: 15px;
+  color: #806b5c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.seo-product-info strong {
+  color: #984e35;
+  font-size: 17px;
+}
+
+.seo-faq {
+  margin-top: 45px;
+}
+
+.seo-faq > h3 {
+  margin-bottom: 20px;
+  color: #743f2b;
+  font-family: "Playfair Display", serif;
+  font-size: 25px;
+}
+
+.seo-faq details {
+  padding: 17px 4px;
+  border-bottom: 1px solid #e8d5bb;
+}
+
+.seo-faq summary {
+  color: #493326;
+  font-size: 14px;
+  font-weight: 700;
+  cursor: pointer;
+}
+
+.seo-faq details p {
+  margin-top: 12px;
+  color: #806b5c;
+  font-size: 13px;
+  line-height: 1.8;
+}
+
+.seo-whatsapp-link {
+  width: fit-content;
+  margin-top: 30px;
+  padding: 14px 22px;
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  border-radius: 5px;
+  background: #20b95b;
+  color: #ffffff;
+  font-size: 13px;
+  font-weight: 800;
+  transition: background 0.2s ease;
+}
+
+.seo-whatsapp-link:hover {
+  background: #159b49;
+}
+
+@media (max-width: 760px) {
+  .seo-content-section {
+    padding: 60px 6%;
+  }
+
+  .seo-product-info {
+    grid-template-columns: 1fr;
+  }
+
+  .seo-product-info p {
+    min-height: auto;
+  }
+}
+
+@media (max-width: 480px) {
+  .seo-content-section {
+    padding: 50px 5%;
+  }
+}
