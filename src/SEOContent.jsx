@@ -47,6 +47,8 @@ function SEOContent() {
 
         <p>
           Looking for Cow Kharvas in Ghatkopar, Mumbai?
+          Looking for Tup in Ghatkopar, Mumbai?
+          Looking for Ghee in Ghatkopar, Mumbai?
           Vedansh Kitchen showcases Kharvas Milk,
           Ready-made Kharvas and Tup (Ghee). Explore our
           products, view their prices and contact us for enquiries.
