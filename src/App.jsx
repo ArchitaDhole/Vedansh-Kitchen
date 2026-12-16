@@ -39,16 +39,16 @@ const products = [
   },
   {
     id: "tup",
-    name: "Tup",
-    marathiName: "तूप",
+    name: "Tup (Ghee)",
+    marathiName: "तूप (Ghee)",
     price: 450,
     quantity: "500 ml",
     marathiQuantity: "५०० मि.ली.",
     image: "/assets/images/tup1.jpeg",
     description:
-      "A traditional kitchen essential for everyday meals and special recipes.",
+      "Explore Tup, also known as Ghee, at Vedansh Kitchen in Ghatkopar, Mumbai. Listed price: ₹450 per 500 ml. Contact us for product enquiries and availability.",
     marathiDescription:
-      "रोजच्या जेवणासाठी आणि खास पदार्थांसाठी पारंपरिक स्वयंपाकघरातील आवश्यक पदार्थ.",
+      "वेदांश किचन, घाटकोपर येथे तूप (Ghee) उपलब्ध आहे. किंमत ₹४५० प्रति ५०० मि.ली. अधिक माहितीसाठी आणि उपलब्धतेसाठी संपर्क साधा.",
   },
 ];
 
@@ -275,21 +275,8 @@ function App() {
   const t = content[language];
 
   useEffect(() => {
-    document.title = "Vedansh Kitchen | खरवस आणि तूप घाटकोपर";
-
-    let description = document.querySelector(
-      'meta[name="description"]'
-    );
-
-    if (!description) {
-      description = document.createElement("meta");
-      description.name = "description";
-      document.head.appendChild(description);
-    }
-
-    description.content =
-      "वेदांश किचन, घाटकोपर मुंबई येथे पारंपरिक खरवस, तयार खरवस आणि तूप उपलब्ध. पदार्थ, किंमती, फोटो आणि व्हिडिओ पाहा.";
-
+    // Keep the SEO title and meta description from index.html unchanged.
+    // Only update the document language when the visitor changes languages.
     document.documentElement.lang = language;
   }, [language]);
 
